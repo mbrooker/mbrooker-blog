@@ -18,13 +18,13 @@ When I speak to AWS customers, especially developers and technology leaders, the
 
 This is an important question for software of all kinds, but most critical for what I'd call *systems software*. The low-level components that we build other components on top of. Databases, schedulers, object stores. That kind of thing.
 
-In this post, I dive into [lease client](https://github.com/marcbrooker/lease-client), a distributed lock client backed by Aurora DSQL or DynamoDB. *lease client* is a useful piece of software in its own right (the [Java predecessor](https://github.com/awslabs/amazon-dynamodb-lock-client) has over 500 stars), but I primarily built it as an example of what I consider today's best practices for building correct systems software.
+In this post, I dive into [lease client](https://github.com/marcbrooker/lease-client), a distributed lock client backed by Aurora DSQL or DynamoDB. *lease client* is a useful piece of software in its own right (the [Java predecessor](https://github.com/awslabs/amazon-dynamodb-lock-client) has over 500 stars, and many more downloads), but I primarily built it as an example of what I consider today's best practices for building correct systems software.
 
 This code is likely to have the lowest bug density of any code I've written in 30 years of writing software for money. And that's despite me not having read or reviewed a single line of the implementation.
 
 This post dives into the approach, the tools I used, and the remaining gaps.
 
-But first: is this *overengineering*? I think not, for two reasons. First, components like this have an awful lot of leverage. If they have bugs, everything on top of them behaves in an unexpected way. Second, this approach is not particularly expensive. Probably three hours of my time, and a day of [Kiro](https://kiro.dev/)'s time was all it took. That's less time than it would have taken me to dash out a solid first release two years ago, and the quality bar here is much higher.
+But first: is this *overengineering*? I think not, for two reasons. First, components like this have an awful lot of leverage. If they have bugs, everything on top of them behaves in an unexpected way. Second, this approach is not particularly expensive. Probably three hours of my time, and a day of [Kiro](https://kiro.dev/)'s time was all it took. That's less time than it would have taken me to dash out a solid first release two years ago, and the quality bar here is much higher. I wouldn't set this bar for most business logic code, but for lower-level implementations it seems to be the right one.
 
 Let's dive into the tools.
 
@@ -118,10 +118,12 @@ This was my first prompt:
 
 > I want to build a version of https://github.com/awslabs/amazon-dynamodb-lock-client in Rust, supporting both DynamoDB and DSQL. I really want a great formal verification story. But it seems Verus doesn't work well with this kind of distributed thinking, and it's not clear how to connect a Lean+Veil story to the Rust code reliably. Maybe https://hydro.run/ would help. Let's start by brainstorming the approach to verification.
 
-A bit of back-and-forth followed, but none of it requiring deep expertise beyond what most distributed systems developers could learn.
+A bit of back-and-forth followed, but none of it requiring deep expertise beyond what most distributed systems developers could learn. But what you do need to be clear on is what problem you're trying to solve. "Go build something" isn't going to achieve what we need.
 
 *Do you understand this code?* In a sense, yes. I understand the properties and assumptions, and understand the lease protocol well. In another sense, no. The Rust code is an implementation detail I haven't read, and I don't understand the details of how it works. In a deeper sense, I think I understand this project more deeply than most code I wrote, because I could focus on properties and assumptions (as I wrote about in [What does it mean to understand what we built?](https://brooker.co.za/blog/2026/11/16/understanding.html).
 
 *Why Aeneas and not Verus?* Aeneas seemed like a better fit for this kind of code, while Verus seems like a better fit for things that do more low-level bits-and-byte work (especially with *unsafe*). I'm not 100% sure I made the right decision here, but I do like Aeneas's approach.
 
 *What about bugs in the prover? Don't people find Lean bugs all the time?* I'd recommend reading [Leo's posts on this topic](https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/) and learning about the [verified kernels](https://leodemoura.github.io/blog/2026-10-15-lean-now-ships-with-verified-kernels/). But there are risks here: Lean could be broken, Veil could be broken, Aeneas could be broken, our CPU could be broken, etc. If I was a mathematician, I'd be spending a bunch of time thinking about those things. But I'm an engineer, and so I get to do something much less absolute. I get to compare this to the past: is this a higher bar for correctness than what I could have achieved without these tools. The answer is unequivocally *yes*.
+
+*How do I learn to do this?* Try it. That's the first step. Pick something you want to build, and work with your favorite coding agent to build it this way. If you want to know more about what we do at AWS, check out the S3 team's [great pair](https://www.amazon.science/publications/using-lightweight-formal-methods-to-validate-a-key-value-storage-node-in-amazon-s3) [of papers](https://www.amazon.science/publications/validating-a-high-performance-cloud-object-store-with-lightweight-formal-methods) about applying formal methods to systems software. We did a survey in [2025](https://cacm.acm.org/practice/systems-correctness-practices-at-amazon-web-services/) and [2015](https://cacm.acm.org/research/how-amazon-web-services-uses-formal-methods/), but much of what we say there is a bit stale.
