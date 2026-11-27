@@ -13,7 +13,7 @@ title: The properties of crash-only software
 related_posts:
   - "/2025/11/20/what-now.html"
   - "/2021/05/24/metastable.html"
-  - "/2025/06/02/hotos.html"
+  - "/2026/11/30/correctness.html"
 dissimilar_posts:
   - "/2020/07/28/fish.html"
 ---

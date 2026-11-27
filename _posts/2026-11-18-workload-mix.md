@@ -2,6 +2,12 @@
 layout: post
 title: "Traffic mix matters"
 
+related_posts:
+  - "/2026/02/25/sfq.html"
+  - "/2014/12/06/random.html"
+  - "/2024/02/12/parameters.html"
+dissimilar_posts:
+  - "/2015/04/11/zero-one.html"
 ---
 {{ page.title }}
 ================
@@ -900,4 +906,3 @@ This curve goes the other way! The more skewed the distribution, the better the 
   draw([], { ratio: parseFloat(ratioInput.value) || 100 }, 'Choose a cache size and speed, and press Simulate');
 })();
 </script>
-

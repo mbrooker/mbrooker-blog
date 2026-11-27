@@ -11,9 +11,9 @@ title: "Snark, Chord, and Trust in Algorithms"
 
 
 related_posts:
+  - "/2026/11/30/correctness.html"
   - "/2022/06/02/formal.html"
   - "/2022/07/29/getting-into-tla.html"
-  - "/2023/07/28/ds-testing.html"
 dissimilar_posts:
   - "/2020/07/28/fish.html"
 ---

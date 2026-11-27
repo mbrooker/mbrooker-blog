@@ -2,6 +2,12 @@
 layout: post
 title: "Small Decisions: Engineering a Leading Model"
 
+related_posts:
+  - "/2026/10/04/encoders.html"
+  - "/2025/08/12/llms-as-components.html"
+  - "/2025/10/12/barbarians.html"
+dissimilar_posts:
+  - "/2021/04/14/redundancy.html"
 ---
 {{ page.title }}
 ================

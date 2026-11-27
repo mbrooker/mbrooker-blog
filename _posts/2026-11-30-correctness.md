@@ -2,6 +2,12 @@
 layout: post
 title: "A Correctness Approach for Modern Systems Software"
 
+related_posts:
+  - "/2014/03/08/model-checking.html"
+  - "/2024/12/03/aurora-dsql.html"
+  - "/2025/08/15/dynamo-dynamodb-dsql.html"
+dissimilar_posts:
+  - "/2020/07/28/fish.html"
 ---
 {{ page.title }}
 ================
@@ -119,4 +125,3 @@ A bit of back-and-forth followed, but none of it requiring deep expertise beyond
 *Why Aeneas and not Verus?* Aeneas seemed like a better fit for this kind of code, while Verus seems like a better fit for things that do more low-level bits-and-byte work (especially with *unsafe*). I'm not 100% sure I made the right decision here, but I do like Aeneas's approach.
 
 *What about bugs in the prover? Don't people find Lean bugs all the time?* I'd recommend reading [Leo's posts on this topic](https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/) and learning about the [verified kernels](https://leodemoura.github.io/blog/2026-10-15-lean-now-ships-with-verified-kernels/). But there are risks here: Lean could be broken, Veil could be broken, Aeneas could be broken, our CPU could be broken, etc. If I was a mathematician, I'd be spending a bunch of time thinking about those things. But I'm an engineer, and so I get to do something much less absolute. I get to compare this to the past: is this a higher bar for correctness than what I could have achieved without these tools. The answer is unequivocally *yes*.
-

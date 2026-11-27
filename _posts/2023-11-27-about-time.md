@@ -13,7 +13,7 @@ title: "It's About Time!"
 related_posts:
   - "/2014/03/30/lamport-pub.html"
   - "/2014/09/21/liskov-pub.html"
-  - "/2023/10/18/optimism.html"
+  - "/2026/11/30/correctness.html"
 dissimilar_posts:
   - "/2025/06/20/career.html"
 ---

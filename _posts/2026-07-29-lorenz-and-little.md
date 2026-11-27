@@ -2,6 +2,12 @@
 layout: post
 title: "Lorenz and Little: How Much Does Your Tail Cost?"
 
+related_posts:
+  - "/2026/06/19/waiting.html"
+  - "/2021/04/19/latency.html"
+  - "/2020/08/06/erlang.html"
+dissimilar_posts:
+  - "/2021/08/11/arecibo.html"
 ---
 {{ page.title }}
 ================

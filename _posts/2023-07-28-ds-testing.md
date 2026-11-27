@@ -11,9 +11,9 @@ title: "Invariants: A Better Debugger?"
 
 
 related_posts:
+  - "/2026/11/30/correctness.html"
   - "/2014/03/08/model-checking.html"
   - "/2020/10/05/consensus.html"
-  - "/2014/05/10/lynch-pub.html"
 dissimilar_posts:
   - "/2023/09/21/audience.html"
 ---

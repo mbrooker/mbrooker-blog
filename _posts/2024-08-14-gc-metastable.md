@@ -12,8 +12,8 @@ title: "Garbage Collection and Metastability"
 
 related_posts:
   - "/2021/05/24/metastable.html"
+  - "/2026/10/23/animations.html"
   - "/2025/05/20/icpe.html"
-  - "/2021/08/27/caches.html"
 dissimilar_posts:
   - "/2015/05/24/sodium-carbonate.html"
 ---

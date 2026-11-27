@@ -15,7 +15,7 @@ related_posts:
   - "/2020/06/23/code.html"
   - "/2024/04/17/formal.html"
 dissimilar_posts:
-  - "/2023/09/08/exponential.html"
+  - "/2026/07/29/lorenz-and-little.html"
 ---
 {{ page.title }}
 ================

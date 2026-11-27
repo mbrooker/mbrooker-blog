@@ -2,6 +2,12 @@
 layout: post
 title: "Animations for System Builders: Metastability and Lost Writes"
 
+related_posts:
+  - "/2021/05/24/metastable.html"
+  - "/2025/05/20/icpe.html"
+  - "/2024/08/14/gc-metastable.html"
+dissimilar_posts:
+  - "/2015/03/03/sybil.html"
 ---
 {{ page.title }}
 ================
