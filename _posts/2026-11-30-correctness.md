@@ -16,7 +16,7 @@ dissimilar_posts:
 
 When I speak to AWS customers, especially developers and technology leaders, the most common question I get is: how do I ship high quality code now? Or it's variants: how do I avoid shipping slop? What does testing look like now? Do I still need code review for quality? Etc.
 
-This is an important question for software of all kinds, but most critical for what I'd call *systems software*. The low-level components that we build other components on top of. Databases, schedulers, object stores. That kind of thing.
+This is an important question for software of all kinds, but most critical for what I'd call *systems software*. The low-level components that form the base of what we're building. Databases, schedulers, object stores. That kind of thing.
 
 In this post, I dive into [lease client](https://github.com/marcbrooker/lease-client), a distributed lock client backed by Aurora DSQL or DynamoDB. *lease client* is a useful piece of software in its own right (the [Java predecessor](https://github.com/awslabs/amazon-dynamodb-lock-client) has over 500 stars, and many more downloads), but I primarily built it as an example of what I consider today's best practices for building correct systems software.
 
@@ -107,6 +107,16 @@ One subtlety around assumptions is that only some of the properties depend on so
 **Dependencies**. We assume that the backend store, DSQL or DynamoDB, behave as documented in some key ways. Mostly this comes down to *linearizable reads*, and *compare-and-swap* offering strict serializability (which, for DSQL, requires us to structure the schema in a way that a CAS always results in *write-write* conflict). These aren't edge cases for either database, so we're not depending on unusual functionality here.
 
 **Not all properties are proven**. Specifically, our 'no spurious loss' property `P5` is only model checked. This is a liveness property and not a safety one, but there's still a gap here which appears like it could lead to live lock if the model checker misses a case.
+
+## The Feedback Loop
+
+It's easy to look at all these tests and these fancy tools and assume that you've found every bug. Success, as with all software quality projects, isn't a single step of work. It requires feedback.
+
+One source of feedback is the agent itself. Prompted to keep the documentation up-to-date, the agent can keep a list of what isn't covered by proof or testing (see *What is not covered?* in the [README](https://github.com/marcbrooker/lease-client/blob/main/README.md)). Then an agentic loop can drive this set of things down, moving *not covered* into *tested*, and *tested* into *model checked* or *proven*. Once the tools are chosen, running this loop becomes mostly a matter of deciding how much to spend.
+
+The second source of feedback is external testing and validation. Once I had developed this code, I ran [Project C2]() on it. Naively, I thought it wouldn't catch anything. On the first run, it caught two rather major liveness bugs, one in an area that the agent claimed was covered by proofs. It turned out that the scope of the proofs was narrower than the agent was claiming, allowing a subtle timing bug to sneak through. The other was just a proof gap: we weren't really checking `P9` anywhere.
+
+> If the holder crashes and a single waiter keeps trying, the waiter acquires the lock within `lease * (1+ρ)/(1-ρ) + poll_interval + 2 * rpc_timeout` of local time, assuming the store answers within `rpc_timeout`.
 
 ## Frequently Asked Questions
 
