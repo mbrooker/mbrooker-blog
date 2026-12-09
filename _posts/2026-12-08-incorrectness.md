@@ -48,7 +48,9 @@ The only bug I would convincingly call a *safety* bug is [#11](https://github.co
 
 Looking at the formal statement of our safety property from the Veil code gives a clue:
 
-> safety [mutual_exclusion] valid C ∧ valid D → C = D
+{% highlight lean %}
+safety [mutual_exclusion] valid C ∧ valid D → C = D
+{% endhighlight %}
 
 This says "any two clients who believe that have a valid lease are the same client". If we `fork` and the id is re-used, then `C` and `D` could be "the same" in the sense that they have the same id, but different in that they are in different processes and aren't actually providing mutual exclusion.
 
