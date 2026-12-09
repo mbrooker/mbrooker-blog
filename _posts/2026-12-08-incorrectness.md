@@ -75,6 +75,10 @@ None of this changes my opinion on the approach. There's little software I've wr
 
 Finally, thanks to the [Ephyra](https://github.com/datadog-labs/ephyra) and [Specular](https://github.com/specular-org/Specular) folks for breaking my code. It's super exciting to see this explosion of innovation in bug-finding tools (along with our own [C2](https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss) which inspired the original work).
 
+## Conclusion
+
 I believe that we're well set up to enjoy a golden age of software quality. Many people seem to look at the future and see slop, but I look at it and see it being easier than ever to build proven code, to find bugs, and to extensively test critical code bases. There have never been tools like this. It's an exciting time.
+
+But we also need to not see any method as a panacea. Proof, testing, simulation, and bug finding are currently all needed to get to a high level of confidence in real non-trivial systems. Especially where concurrency, parallelism, and failures are part of the system behavior. We have new and powerful tools, but it's not yet time to trust anybody who says that their one tool will solve all your problems.
 
 
