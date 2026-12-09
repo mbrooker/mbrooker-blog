@@ -11,11 +11,11 @@ title: "Invariants: A Better Debugger?"
 
 
 related_posts:
-  - "/2026/11/30/correctness.html"
-  - "/2014/03/08/model-checking.html"
-  - "/2020/10/05/consensus.html"
+  - "/2013/01/20/two-phase.html"
+  - "/2022/04/11/simulation.html"
+  - "/2021/11/16/paxos.html"
 dissimilar_posts:
-  - "/2023/09/21/audience.html"
+  - "/2020/01/02/why-distributed.html"
 ---
 {{ page.title }}
 ================

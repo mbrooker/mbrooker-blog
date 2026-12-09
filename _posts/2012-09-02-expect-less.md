@@ -12,10 +12,10 @@ title: Expect Less, Get More?
 
 related_posts:
   - "/2026/03/25/ic-junior.html"
+  - "/2020/05/25/reading.html"
   - "/2020/09/02/learning.html"
-  - "/2020/10/19/big-changes.html"
 dissimilar_posts:
-  - "/2015/05/24/sodium-carbonate.html"
+  - "/2021/08/27/caches.html"
 ---
 {{ page.title }}
 ================

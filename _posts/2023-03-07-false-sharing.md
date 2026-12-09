@@ -13,9 +13,9 @@ title: "False Sharing versus Perfect Placement"
 related_posts:
   - "/2023/02/07/hot-keys.html"
   - "/2022/10/04/commitment.html"
-  - "/2021/01/22/cloud-scale.html"
+  - "/2025/10/05/locality.html"
 dissimilar_posts:
-  - "/2026/04/09/waterfall-vs-spec.html"
+  - "/2020/10/05/consensus.html"
 ---
 {{ page.title }}
 ================

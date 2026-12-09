@@ -11,11 +11,11 @@ title: "On The Acoustics of Cocktail Parties"
 
 
 related_posts:
+  - "/2018/01/01/balls-into-bins.html"
   - "/2021/05/24/metastable.html"
-  - "/2020/08/06/erlang.html"
-  - "/2025/05/20/icpe.html"
+  - "/2024/07/25/cap-again.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2021/04/19/latency.html"
 ---
 {{ page.title }}
 ================

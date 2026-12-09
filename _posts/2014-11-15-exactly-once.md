@@ -11,11 +11,11 @@ title: "Exactly-Once Delivery May Not Be What You Want"
 
 
 related_posts:
-  - "/2014/01/12/ben-or.html"
-  - "/2025/11/18/consistency.html"
-  - "/2026/02/25/sfq.html"
+  - "/2020/01/02/why-distributed.html"
+  - "/2014/10/25/ice-cream.html"
+  - "/2023/10/18/optimism.html"
 dissimilar_posts:
-  - "/2026/06/18/my-blog-and-ai.html"
+  - "/2022/04/11/simulation.html"
 ---
 {{ page.title }}
 ================

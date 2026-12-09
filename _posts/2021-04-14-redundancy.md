@@ -11,11 +11,11 @@ title: "Redundant against what?"
 
 
 related_posts:
+  - "/2020/01/02/why-distributed.html"
   - "/2019/06/20/redundancy.html"
-  - "/2019/05/01/emergent.html"
   - "/2015/06/20/calisto.html"
 dissimilar_posts:
-  - "/2026/06/18/my-blog-and-ai.html"
+  - "/2024/08/14/gc-metastable.html"
 ---
 {{ page.title }}
 ================

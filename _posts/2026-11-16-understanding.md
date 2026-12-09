@@ -4,10 +4,10 @@ title: "What does it mean to understand what we built?"
 
 related_posts:
   - "/2020/06/23/code.html"
-  - "/2022/11/22/manifesto.html"
-  - "/2019/04/03/learning.html"
+  - "/2026/04/30/be-right.html"
+  - "/2026/03/20/ic-leadership.html"
 dissimilar_posts:
-  - "/2022/02/28/retries.html"
+  - "/2018/06/20/littles-law.html"
 ---
 {{ page.title }}
 ================

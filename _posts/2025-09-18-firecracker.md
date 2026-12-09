@@ -4,10 +4,10 @@ title: "Seven Years of Firecracker"
 
 related_posts:
   - "/2020/02/19/firecracker.html"
-  - "/2024/12/03/aurora-dsql.html"
+  - "/2022/11/29/snapstart.html"
   - "/2024/11/14/lambda-ten-years.html"
 dissimilar_posts:
-  - "/2015/05/24/sodium-carbonate.html"
+  - "/2012/02/11/latency-lags-bandwidth.html"
 ---
 {{ page.title }}
 ================

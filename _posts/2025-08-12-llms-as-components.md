@@ -3,11 +3,11 @@ layout: post
 title: "LLMs as Parts of Systems"
 
 related_posts:
-  - "/2025/10/12/barbarians.html"
-  - "/2025/12/16/natural-language.html"
-  - "/2026/09/28/engineering-system-one.html"
+  - "/2026/06/18/my-blog-and-ai.html"
+  - "/2026/05/18/whats-easy-whats-hard.html"
+  - "/2026/04/30/be-right.html"
 dissimilar_posts:
-  - "/2022/02/28/retries.html"
+  - "/2012/11/13/increment.html"
 ---
 {{ page.title }}
 ================

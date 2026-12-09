@@ -11,11 +11,11 @@ title: "Ten Years of AWS Lambda"
 
 
 related_posts:
+  - "/2022/11/29/snapstart.html"
   - "/2023/05/23/snapshot-loading.html"
-  - "/2024/12/03/aurora-dsql.html"
-  - "/2020/02/19/firecracker.html"
+  - "/2025/09/18/firecracker.html"
 dissimilar_posts:
-  - "/2013/05/25/patterns-of-design.html"
+  - "/2025/06/02/hotos.html"
 ---
 {{ page.title }}
 ================

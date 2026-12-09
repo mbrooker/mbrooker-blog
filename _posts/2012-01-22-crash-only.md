@@ -12,10 +12,10 @@ title: The properties of crash-only software
 
 related_posts:
   - "/2025/11/20/what-now.html"
-  - "/2021/05/24/metastable.html"
-  - "/2026/11/30/correctness.html"
+  - "/2015/06/20/calisto.html"
+  - "/2014/11/15/exactly-once.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2025/02/05/feketes.html"
 ---
 {{ page.title }}
 ================

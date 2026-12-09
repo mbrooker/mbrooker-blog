@@ -3,11 +3,11 @@ layout: post
 title: "Building Correct Systems Software"
 
 related_posts:
-  - "/2014/03/08/model-checking.html"
-  - "/2024/12/03/aurora-dsql.html"
-  - "/2025/08/15/dynamo-dynamodb-dsql.html"
+  - "/2026/12/08/incorrectness.html"
+  - "/2023/11/27/about-time.html"
+  - "/2022/07/29/getting-into-tla.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2026/05/20/hypothesis.html"
 ---
 {{ page.title }}
 ================

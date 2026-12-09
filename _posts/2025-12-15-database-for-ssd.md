@@ -3,11 +3,11 @@ layout: post
 title: "What Does a Database for SSDs Look Like?"
 
 related_posts:
-  - "/2022/10/04/commitment.html"
-  - "/2021/03/25/latency-bandwidth.html"
-  - "/2012/02/11/latency-lags-bandwidth.html"
+  - "/2024/12/03/aurora-dsql.html"
+  - "/2024/12/04/inside-dsql.html"
+  - "/2025/11/02/thinking-dsql.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2016/01/03/correlation.html"
 ---
 {{ page.title }}
 ================

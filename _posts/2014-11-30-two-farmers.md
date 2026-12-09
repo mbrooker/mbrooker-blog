@@ -11,11 +11,11 @@ title: "Two Farmers and Common Knowledge"
 
 
 related_posts:
-  - "/2014/01/12/ben-or.html"
-  - "/2014/05/10/lynch-pub.html"
-  - "/2026/02/25/sfq.html"
+  - "/2014/10/25/ice-cream.html"
+  - "/2015/03/03/sybil.html"
+  - "/2013/01/20/two-phase.html"
 dissimilar_posts:
-  - "/2013/12/14/intel-hle.html"
+  - "/2026/01/12/agent-box.html"
 ---
 {{ page.title }}
 ================

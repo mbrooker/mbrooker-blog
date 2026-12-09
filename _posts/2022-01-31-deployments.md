@@ -11,11 +11,11 @@ title: "Software Deployment, Speed, and Safety"
 
 
 related_posts:
-  - "/2024/06/04/scale.html"
-  - "/2019/04/03/learning.html"
-  - "/2015/06/20/calisto.html"
+  - "/2023/11/27/about-time.html"
+  - "/2026/11/30/correctness.html"
+  - "/2026/04/30/be-right.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2024/12/03/aurora-dsql.html"
 ---
 {{ page.title }}
 ================

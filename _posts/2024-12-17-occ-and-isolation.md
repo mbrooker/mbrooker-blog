@@ -12,10 +12,10 @@ title: "Snapshot Isolation vs Serializability"
 
 related_posts:
   - "/2024/12/05/inside-dsql-writes.html"
-  - "/2024/01/23/big-deal.html"
   - "/2025/02/05/feketes.html"
+  - "/2024/01/23/big-deal.html"
 dissimilar_posts:
-  - "/2026/01/21/pass-k.html"
+  - "/2012/02/11/latency-lags-bandwidth.html"
 ---
 {{ page.title }}
 ================

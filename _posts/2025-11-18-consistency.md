@@ -3,11 +3,11 @@ layout: post
 title: "Why Strong Consistency?"
 
 related_posts:
-  - "/2024/12/04/inside-dsql.html"
   - "/2024/12/05/inside-dsql-writes.html"
-  - "/2025/08/15/dynamo-dynamodb-dsql.html"
+  - "/2024/12/06/inside-dsql-cap.html"
+  - "/2025/11/02/thinking-dsql.html"
 dissimilar_posts:
-  - "/2015/04/11/zero-one.html"
+  - "/2022/08/11/backoff.html"
 ---
 {{ page.title }}
 ================

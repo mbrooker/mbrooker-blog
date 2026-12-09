@@ -3,11 +3,11 @@ layout: post
 title: "Is this blog written by AI?"
 
 related_posts:
-  - "/2025/08/12/llms-as-components.html"
+  - "/2026/05/18/whats-easy-whats-hard.html"
   - "/2026/04/30/be-right.html"
-  - "/2022/11/08/writing.html"
+  - "/2026/01/12/agent-box.html"
 dissimilar_posts:
-  - "/2022/09/02/ecdf.html"
+  - "/2024/02/12/parameters.html"
 ---
 {{ page.title }}
 ================

@@ -11,11 +11,11 @@ title: "Consensus is Harder Than It Looks"
 
 
 related_posts:
-  - "/2014/01/12/ben-or.html"
-  - "/2014/05/10/lynch-pub.html"
-  - "/2019/05/01/emergent.html"
+  - "/2014/05/19/vr.html"
+  - "/2014/04/14/failure-detectors.html"
+  - "/2021/11/16/paxos.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2024/01/18/scalability.html"
 ---
 {{ page.title }}
 ================

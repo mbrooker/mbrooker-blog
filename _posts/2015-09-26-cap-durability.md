@@ -15,7 +15,7 @@ related_posts:
   - "/2014/07/16/pacelc.html"
   - "/2018/02/25/availability-liveness.html"
 dissimilar_posts:
-  - "/2026/03/18/apprentice.html"
+  - "/2014/05/19/vr.html"
 ---
 {{ page.title }}
 ================

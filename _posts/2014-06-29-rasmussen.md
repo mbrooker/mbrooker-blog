@@ -11,11 +11,11 @@ title: "The Operations Gradient: Improving Safety in Complex Systems"
 
 
 related_posts:
-  - "/2016/01/03/correlation.html"
   - "/2015/11/05/heuristics.html"
-  - "/2019/06/17/chernobyl.html"
+  - "/2019/08/12/kind-wicked.html"
+  - "/2016/01/03/correlation.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2026/06/19/waiting.html"
 ---
 {{ page.title }}
 ================

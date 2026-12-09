@@ -4,10 +4,10 @@ title: "Small Decisions: Engineering a Leading Model"
 
 related_posts:
   - "/2026/10/04/encoders.html"
-  - "/2025/08/12/llms-as-components.html"
-  - "/2025/10/12/barbarians.html"
+  - "/2024/03/04/mousetrap.html"
+  - "/2026/04/30/be-right.html"
 dissimilar_posts:
-  - "/2021/04/14/redundancy.html"
+  - "/2024/12/04/inside-dsql.html"
 ---
 {{ page.title }}
 ================

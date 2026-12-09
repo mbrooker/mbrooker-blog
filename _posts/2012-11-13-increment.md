@@ -15,7 +15,7 @@ related_posts:
   - "/2012/09/10/volatile.html"
   - "/2012/09/10/locking.html"
 dissimilar_posts:
-  - "/2026/03/18/apprentice.html"
+  - "/2025/06/02/hotos.html"
 ---
 {{ page.title }}
 ================

@@ -12,10 +12,10 @@ title: "When Redundancy Actually Helps"
 
 related_posts:
   - "/2021/04/14/redundancy.html"
-  - "/2019/05/01/emergent.html"
   - "/2016/01/03/correlation.html"
+  - "/2023/09/08/exponential.html"
 dissimilar_posts:
-  - "/2026/06/18/my-blog-and-ai.html"
+  - "/2013/05/25/patterns-of-design.html"
 ---
 {{ page.title }}
 ================

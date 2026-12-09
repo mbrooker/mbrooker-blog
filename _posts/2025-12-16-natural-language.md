@@ -4,10 +4,10 @@ title: "On the success of 'natural language programming'"
 
 related_posts:
   - "/2026/04/09/waterfall-vs-spec.html"
-  - "/2022/07/29/getting-into-tla.html"
   - "/2020/06/23/code.html"
+  - "/2021/11/16/paxos.html"
 dissimilar_posts:
-  - "/2023/03/07/false-sharing.html"
+  - "/2022/11/29/snapstart.html"
 ---
 {{ page.title }}
 ================

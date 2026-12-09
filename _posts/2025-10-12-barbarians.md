@@ -3,11 +3,11 @@ layout: post
 title: "Is Systems Research Really Just About Making Numbers Bigger?"
 
 related_posts:
-  - "/2026/04/30/be-right.html"
-  - "/2025/08/12/llms-as-components.html"
-  - "/2026/02/07/you-are-here.html"
+  - "/2020/05/25/reading.html"
+  - "/2025/06/02/hotos.html"
+  - "/2023/05/10/open-closed.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2024/01/23/big-deal.html"
 ---
 {{ page.title }}
 ================

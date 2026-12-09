@@ -12,10 +12,10 @@ title: "Getting Big Things Done"
 
 related_posts:
   - "/2024/03/04/mousetrap.html"
-  - "/2020/06/23/code.html"
-  - "/2026/03/20/ic-leadership.html"
+  - "/2022/11/08/writing.html"
+  - "/2013/05/25/patterns-of-design.html"
 dissimilar_posts:
-  - "/2025/10/05/locality.html"
+  - "/2023/08/25/party-time.html"
 ---
 {{ page.title }}
 ================

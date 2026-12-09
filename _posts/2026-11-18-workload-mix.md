@@ -3,11 +3,11 @@ layout: post
 title: "Traffic mix matters"
 
 related_posts:
+  - "/2026/07/29/lorenz-and-little.html"
+  - "/2026/06/19/waiting.html"
   - "/2026/02/25/sfq.html"
-  - "/2014/12/06/random.html"
-  - "/2024/02/12/parameters.html"
 dissimilar_posts:
-  - "/2015/04/11/zero-one.html"
+  - "/2012/09/10/locking.html"
 ---
 {{ page.title }}
 ================

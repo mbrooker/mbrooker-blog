@@ -11,11 +11,11 @@ title: "One or Two? How Many Queues?"
 
 
 related_posts:
-  - "/2026/02/25/sfq.html"
-  - "/2023/05/10/open-closed.html"
   - "/2020/08/06/erlang.html"
+  - "/2018/06/20/littles-law.html"
+  - "/2021/01/06/quorum-availability.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2012/09/02/expect-less.html"
 ---
 {{ page.title }}
 ================

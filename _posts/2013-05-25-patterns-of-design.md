@@ -12,10 +12,10 @@ title: Some Patterns of Engineering Design Meetings
 
 related_posts:
   - "/2015/01/25/patterns.html"
-  - "/2020/06/23/code.html"
   - "/2024/04/17/formal.html"
+  - "/2020/10/19/big-changes.html"
 dissimilar_posts:
-  - "/2026/07/29/lorenz-and-little.html"
+  - "/2018/02/25/availability-liveness.html"
 ---
 {{ page.title }}
 ================

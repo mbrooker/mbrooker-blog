@@ -11,11 +11,11 @@ title: "Open and Closed, Omission and Collapse"
 
 
 related_posts:
-  - "/2020/08/06/erlang.html"
   - "/2021/08/05/utilization.html"
-  - "/2025/05/20/icpe.html"
+  - "/2026/07/29/lorenz-and-little.html"
+  - "/2021/04/19/latency.html"
 dissimilar_posts:
-  - "/2015/05/24/sodium-carbonate.html"
+  - "/2014/08/09/formal-methods.html"
 ---
 {{ page.title }}
 ================

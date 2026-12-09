@@ -12,10 +12,10 @@ title: "What You Can Learn From Old Hard Drive Adverts"
 
 related_posts:
   - "/2012/02/11/latency-lags-bandwidth.html"
-  - "/2025/12/15/database-for-ssd.html"
+  - "/2013/07/14/io-performance.html"
   - "/2014/07/04/iostat-pct.html"
 dissimilar_posts:
-  - "/2015/05/24/sodium-carbonate.html"
+  - "/2024/07/29/aurora-serverless.html"
 ---
 {{ page.title }}
 ================

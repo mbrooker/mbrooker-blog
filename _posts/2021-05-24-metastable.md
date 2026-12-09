@@ -11,11 +11,11 @@ title: "Metastability and Distributed Systems"
 
 
 related_posts:
-  - "/2025/05/20/icpe.html"
+  - "/2021/08/27/caches.html"
   - "/2024/08/14/gc-metastable.html"
   - "/2026/10/23/animations.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2012/01/22/crash-only.html"
 ---
 {{ page.title }}
 ================

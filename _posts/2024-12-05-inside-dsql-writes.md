@@ -12,10 +12,10 @@ title: "DSQL Vignette: Transactions and Durability"
 
 related_posts:
   - "/2024/12/04/inside-dsql.html"
-  - "/2024/12/17/occ-and-isolation.html"
-  - "/2026/07/19/dsql-paper.html"
+  - "/2025/04/17/decomposing.html"
+  - "/2024/12/06/inside-dsql-cap.html"
 dissimilar_posts:
-  - "/2015/05/24/sodium-carbonate.html"
+  - "/2016/01/03/correlation.html"
 ---
 {{ page.title }}
 ================

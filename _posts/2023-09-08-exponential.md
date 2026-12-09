@@ -11,11 +11,11 @@ title: "Exponential Value at Linear Cost"
 
 
 related_posts:
-  - "/2020/08/06/erlang.html"
-  - "/2023/02/07/hot-keys.html"
-  - "/2023/03/23/economics.html"
+  - "/2021/04/14/redundancy.html"
+  - "/2019/06/20/redundancy.html"
+  - "/2016/01/03/correlation.html"
 dissimilar_posts:
-  - "/2026/06/18/my-blog-and-ai.html"
+  - "/2014/05/10/lynch-pub.html"
 ---
 {{ page.title }}
 ================

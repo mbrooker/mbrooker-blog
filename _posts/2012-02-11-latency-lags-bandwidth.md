@@ -13,9 +13,9 @@ title: Latency lags bandwidth
 related_posts:
   - "/2021/03/25/latency-bandwidth.html"
   - "/2025/12/15/database-for-ssd.html"
-  - "/2021/08/05/utilization.html"
+  - "/2023/01/06/erasure.html"
 dissimilar_posts:
-  - "/2015/05/24/sodium-carbonate.html"
+  - "/2015/04/11/zero-one.html"
 ---
 {{ page.title }}
 ================

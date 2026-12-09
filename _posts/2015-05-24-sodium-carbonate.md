@@ -11,11 +11,11 @@ title: "Sodium Carbonate, and Ramenized Pasta"
 
 
 related_posts:
+  - "/2023/12/15/sieve.html"
+  - "/2024/03/04/mousetrap.html"
   - "/2013/01/20/two-phase.html"
-  - "/2026/02/25/sfq.html"
-  - "/2014/03/08/model-checking.html"
 dissimilar_posts:
-  - "/2012/09/02/expect-less.html"
+  - "/2014/12/06/random.html"
 ---
 {{ page.title }}
 ================

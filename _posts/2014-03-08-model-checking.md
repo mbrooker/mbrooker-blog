@@ -11,11 +11,11 @@ title: "Snark, Chord, and Trust in Algorithms"
 
 
 related_posts:
-  - "/2026/11/30/correctness.html"
-  - "/2022/06/02/formal.html"
-  - "/2022/07/29/getting-into-tla.html"
+  - "/2021/11/16/paxos.html"
+  - "/2026/12/08/incorrectness.html"
+  - "/2014/04/14/failure-detectors.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2021/08/05/utilization.html"
 ---
 {{ page.title }}
 ================

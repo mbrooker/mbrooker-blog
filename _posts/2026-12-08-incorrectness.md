@@ -3,11 +3,11 @@ layout: post
 title: "Correct Software II: What Went Wrong"
 
 related_posts:
-  - "/2014/03/08/model-checking.html"
-  - "/2024/12/03/aurora-dsql.html"
-  - "/2025/08/15/dynamo-dynamodb-dsql.html"
+  - "/2026/11/30/correctness.html"
+  - "/2023/11/27/about-time.html"
+  - "/2023/07/28/ds-testing.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2024/11/14/lambda-ten-years.html"
 ---
 {{ page.title }}
 ================

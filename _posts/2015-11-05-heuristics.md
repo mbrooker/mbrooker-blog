@@ -12,10 +12,10 @@ title: "Heuristic Traps for Systems Operators"
 
 related_posts:
   - "/2014/06/29/rasmussen.html"
-  - "/2022/12/15/thumb.html"
-  - "/2024/03/04/mousetrap.html"
+  - "/2026/03/20/ic-leadership.html"
+  - "/2019/08/12/kind-wicked.html"
 dissimilar_posts:
-  - "/2023/06/19/container.html"
+  - "/2013/01/20/two-phase.html"
 ---
 {{ page.title }}
 ================

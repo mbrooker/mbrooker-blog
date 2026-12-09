@@ -11,11 +11,11 @@ title: "Use of Formal Methods at Amazon Web Services"
 
 
 related_posts:
-  - "/2022/07/29/getting-into-tla.html"
   - "/2015/03/29/formal.html"
+  - "/2022/07/29/getting-into-tla.html"
   - "/2024/04/17/formal.html"
 dissimilar_posts:
-  - "/2019/06/17/chernobyl.html"
+  - "/2014/10/12/harvest-yield.html"
 ---
 {{ page.title }}
 ================

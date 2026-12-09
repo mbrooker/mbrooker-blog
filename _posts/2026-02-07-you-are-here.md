@@ -3,11 +3,11 @@ layout: post
 title: "You Are Here"
 
 related_posts:
-  - "/2024/03/04/mousetrap.html"
+  - "/2026/03/25/ic-junior.html"
   - "/2026/03/20/ic-leadership.html"
-  - "/2025/10/12/barbarians.html"
+  - "/2026/05/18/whats-easy-whats-hard.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2024/01/23/big-deal.html"
 ---
 {{ page.title }}
 ================

@@ -12,10 +12,10 @@ title: "The Space Between Theory and Practice in Distributed Systems"
 
 related_posts:
   - "/2019/04/03/learning.html"
-  - "/2014/05/10/lynch-pub.html"
-  - "/2014/09/21/liskov-pub.html"
+  - "/2014/07/16/pacelc.html"
+  - "/2024/07/25/cap-again.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2024/01/18/scalability.html"
 ---
 {{ page.title }}
 ================

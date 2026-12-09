@@ -11,11 +11,11 @@ title: "Amazon's Distributed Computing Manifesto"
 
 
 related_posts:
-  - "/2019/04/03/learning.html"
+  - "/2022/07/12/dynamodb.html"
+  - "/2025/08/15/dynamo-dynamodb-dsql.html"
   - "/2024/11/14/lambda-ten-years.html"
-  - "/2024/06/04/scale.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2014/03/30/lamport-pub.html"
 ---
 {{ page.title }}
 ================

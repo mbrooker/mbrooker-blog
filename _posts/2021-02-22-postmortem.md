@@ -11,11 +11,11 @@ title: "Incident Response Isn't Enough"
 
 
 related_posts:
-  - "/2018/02/25/availability-liveness.html"
+  - "/2021/04/14/redundancy.html"
   - "/2016/01/03/correlation.html"
-  - "/2015/09/26/cap-durability.html"
+  - "/2014/06/29/rasmussen.html"
 dissimilar_posts:
-  - "/2012/01/17/two-random.html"
+  - "/2024/12/06/inside-dsql-cap.html"
 ---
 {{ page.title }}
 ================

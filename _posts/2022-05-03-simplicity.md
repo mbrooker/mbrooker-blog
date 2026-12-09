@@ -12,10 +12,10 @@ title: "What is a simple system?"
 
 related_posts:
   - "/2024/06/04/scale.html"
-  - "/2014/05/10/lynch-pub.html"
-  - "/2021/01/22/cloud-scale.html"
+  - "/2020/01/02/why-distributed.html"
+  - "/2022/04/11/simulation.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2026/01/21/pass-k.html"
 ---
 {{ page.title }}
 ================

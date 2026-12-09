@@ -11,11 +11,11 @@ title: "The Fundamental Mechanism of Scaling"
 
 
 related_posts:
+  - "/2023/10/18/optimism.html"
   - "/2019/05/01/emergent.html"
-  - "/2024/06/04/scale.html"
-  - "/2020/10/05/consensus.html"
+  - "/2019/04/03/learning.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2025/10/12/barbarians.html"
 ---
 {{ page.title }}
 ================

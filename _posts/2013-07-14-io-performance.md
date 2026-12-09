@@ -12,10 +12,10 @@ title: "Beyond iostat: Storage performance analysis with blktrace"
 
 related_posts:
   - "/2014/07/04/iostat-pct.html"
-  - "/2021/03/25/latency-bandwidth.html"
   - "/2014/12/06/random.html"
+  - "/2017/12/28/mean.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2014/05/10/lynch-pub.html"
 ---
 {{ page.title }}
 ================

@@ -1,14 +1,14 @@
 # Related Posts Generator for Jekyll using Amazon Bedrock
 
-This tool uses Amazon Bedrock's Titan Text Embeddings model to find semantically related posts in your Jekyll blog and updates each post's frontmatter with links to related content.
+This tool uses Cohere Embed v4 through Amazon Bedrock to find semantically related posts in your Jekyll blog and updates each post's YAML frontmatter with links to related content.
 
 ## How It Works
 
 1. Reads all Markdown posts from your `_posts` directory
-2. Generates text embeddings for each post using Amazon Bedrock's Titan Text Embeddings model
-3. Calculates cosine similarity between post embeddings to find semantically related content
-4. For each post, finds the most similar posts
-5. Updates the frontmatter of each post with related posts URLs
+2. Generates text embeddings for each post using Cohere Embed v4 through Amazon Bedrock
+3. Calculates cosine similarity between post embeddings
+4. Selects the most similar posts and one mid-ranked discovery post
+5. Updates each post's YAML frontmatter with the selected URLs
 
 ## Requirements
 
@@ -23,7 +23,7 @@ This tool uses Amazon Bedrock's Titan Text Embeddings model to find semantically
    aws configure
    ```
 
-2. Ensure your AWS account has access to Amazon Bedrock and the Titan Text Embeddings model (`amazon.titan-embed-text-v1`).
+2. Ensure your AWS account has access to the US cross-Region Cohere Embed v4 inference profile (`us.cohere.embed-v4:0`) in Amazon Bedrock.
 
 3. Grant the necessary permissions to your AWS user or role:
    ```json
@@ -36,7 +36,8 @@ This tool uses Amazon Bedrock's Titan Text Embeddings model to find semantically
                    "bedrock:InvokeModel"
                ],
                "Resource": [
-                   "arn:aws:bedrock:*:*:model/amazon.titan-embed-text-v1"
+                   "arn:aws:bedrock:*:*:inference-profile/us.cohere.embed-v4:0",
+                   "arn:aws:bedrock:*::foundation-model/cohere.embed-v4:0"
                ]
            }
        ]
@@ -58,19 +59,29 @@ This tool uses Amazon Bedrock's Titan Text Embeddings model to find semantically
    cargo run --release
    ```
 
-3. To run in dry-run mode (no files will be modified):
+3. To run in dry-run mode (post files are not modified):
    ```
    cargo run --release -- --dry-run
    ```
 
-4. The program will automatically:
+4. To discard all cached embeddings before a run:
+   ```
+   cargo run --release -- --drop-cache
+   ```
+
+   Flags can be combined:
+   ```
+   cargo run --release -- --dry-run --drop-cache
+   ```
+
+5. The program will automatically:
    - Find the blog root directory
    - Locate all posts
    - Generate embeddings using Amazon Bedrock
    - Calculate similarities between posts
    - Update posts with a `related_posts` section in the frontmatter
 
-5. Make sure your Jekyll post layout uses these related posts:
+6. Make sure your Jekyll post layout uses these related posts:
    ```html
    <div id="related">
      <h2>Related Posts</h2>
@@ -101,7 +112,7 @@ This tool uses Amazon Bedrock's Titan Text Embeddings model to find semantically
 
 ## Benefits of Using Embeddings
 
-Using Amazon Bedrock's Titan Text Embeddings model provides several advantages over simple keyword matching:
+Using Cohere Embed v4 through Amazon Bedrock provides several advantages over simple keyword matching:
 
 1. **Semantic Understanding**: The model understands the meaning and context of words, not just their presence
 2. **Better Relevance**: Posts are matched based on conceptual similarity, not just shared keywords
@@ -113,5 +124,5 @@ Using Amazon Bedrock's Titan Text Embeddings model provides several advantages o
 - This is a one-time operation that updates your post files. Run it whenever you add new content.
 - The tool uses the post title and body content to generate embeddings for similarity matching.
 - Make sure to back up your posts before running this tool for the first time.
-- Use the `--dry-run` option to see what changes would be made without actually modifying any files.
+- Use the `--dry-run` option to see what post changes would be made. Embeddings may still be added to the cache.
 - API calls to Amazon Bedrock may incur costs in your AWS account.

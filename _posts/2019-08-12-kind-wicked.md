@@ -12,10 +12,10 @@ title: "Kindness, Wickedness and Safety"
 
 related_posts:
   - "/2014/06/29/rasmussen.html"
-  - "/2026/04/30/be-right.html"
-  - "/2019/04/03/learning.html"
+  - "/2015/11/05/heuristics.html"
+  - "/2019/06/17/chernobyl.html"
 dissimilar_posts:
-  - "/2013/07/14/io-performance.html"
+  - "/2017/12/28/mean.html"
 ---
 {{ page.title }}
 ================

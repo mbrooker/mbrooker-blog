@@ -11,11 +11,11 @@ title: "Failure Detectors, and Non-Blocking Atomic Commit"
 
 
 related_posts:
-  - "/2014/01/12/ben-or.html"
   - "/2020/10/05/consensus.html"
-  - "/2014/05/10/lynch-pub.html"
+  - "/2014/01/12/ben-or.html"
+  - "/2013/01/20/two-phase.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2026/11/18/workload-mix.html"
 ---
 {{ page.title }}
 ================

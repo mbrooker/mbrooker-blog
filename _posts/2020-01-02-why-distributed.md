@@ -12,10 +12,10 @@ title: "Why do we need distributed systems?"
 
 related_posts:
   - "/2024/06/04/scale.html"
+  - "/2021/04/14/redundancy.html"
   - "/2019/04/03/learning.html"
-  - "/2021/01/22/cloud-scale.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2020/05/25/reading.html"
 ---
 {{ page.title }}
 ================

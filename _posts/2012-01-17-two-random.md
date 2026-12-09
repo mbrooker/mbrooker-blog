@@ -12,10 +12,10 @@ title: The power of two random choices
 
 related_posts:
   - "/2024/03/25/needles.html"
+  - "/2020/08/06/erlang.html"
   - "/2018/01/01/balls-into-bins.html"
-  - "/2022/10/21/nudge.html"
 dissimilar_posts:
-  - "/2025/02/05/feketes.html"
+  - "/2014/07/04/iostat-pct.html"
 ---
 {{ page.title }}
 ================

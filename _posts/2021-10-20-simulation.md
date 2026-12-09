@@ -11,11 +11,11 @@ title: "Serial, Parallel, and Quorum Latencies"
 
 
 related_posts:
+  - "/2021/04/19/latency.html"
   - "/2022/04/11/simulation.html"
-  - "/2022/10/21/nudge.html"
-  - "/2026/02/25/sfq.html"
+  - "/2026/07/29/lorenz-and-little.html"
 dissimilar_posts:
-  - "/2019/08/12/kind-wicked.html"
+  - "/2014/03/08/model-checking.html"
 ---
 {{ page.title }}
 ================

@@ -11,11 +11,11 @@ title: "Container Loading in AWS Lambda"
 
 
 related_posts:
+  - "/2022/11/29/snapstart.html"
   - "/2024/11/14/lambda-ten-years.html"
-  - "/2021/08/27/caches.html"
-  - "/2024/04/25/memorydb.html"
+  - "/2025/09/18/firecracker.html"
 dissimilar_posts:
-  - "/2023/09/21/audience.html"
+  - "/2025/12/15/database-for-ssd.html"
 ---
 {{ page.title }}
 ================

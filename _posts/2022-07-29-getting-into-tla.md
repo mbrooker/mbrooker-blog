@@ -12,10 +12,10 @@ title: "Getting into formal specification, and getting my team into it too"
 
 related_posts:
   - "/2014/08/09/formal-methods.html"
-  - "/2024/04/17/formal.html"
   - "/2015/03/29/formal.html"
+  - "/2024/04/17/formal.html"
 dissimilar_posts:
-  - "/2022/02/28/retries.html"
+  - "/2026/11/18/workload-mix.html"
 ---
 {{ page.title }}
 ================

@@ -12,10 +12,10 @@ title: "Quorum Availability"
 
 related_posts:
   - "/2018/02/25/availability-liveness.html"
+  - "/2024/07/25/cap-again.html"
   - "/2020/10/05/consensus.html"
-  - "/2019/05/01/emergent.html"
 dissimilar_posts:
-  - "/2026/06/18/my-blog-and-ai.html"
+  - "/2014/12/06/random.html"
 ---
 {{ page.title }}
 ================

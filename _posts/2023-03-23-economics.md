@@ -12,10 +12,10 @@ title: "Surprising Scalability of Multitenancy"
 
 related_posts:
   - "/2024/01/18/scalability.html"
-  - "/2024/11/14/lambda-ten-years.html"
-  - "/2021/08/05/utilization.html"
+  - "/2024/06/04/scale.html"
+  - "/2020/08/06/erlang.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2024/08/14/gc-metastable.html"
 ---
 {{ page.title }}
 ================

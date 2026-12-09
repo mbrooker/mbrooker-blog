@@ -12,10 +12,10 @@ title: The benefits of having data
 
 related_posts:
   - "/2016/01/03/correlation.html"
-  - "/2012/02/11/latency-lags-bandwidth.html"
-  - "/2015/09/26/cap-durability.html"
+  - "/2021/03/25/latency-bandwidth.html"
+  - "/2014/07/04/iostat-pct.html"
 dissimilar_posts:
-  - "/2014/11/15/exactly-once.html"
+  - "/2012/01/22/crash-only.html"
 ---
 {{ page.title }}
 ================

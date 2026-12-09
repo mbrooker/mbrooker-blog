@@ -13,9 +13,9 @@ title: "Some Virtualization Papers Worth Reading"
 related_posts:
   - "/2020/02/19/firecracker.html"
   - "/2025/09/18/firecracker.html"
-  - "/2023/07/13/osdi.html"
+  - "/2020/05/25/reading.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2022/11/08/writing.html"
 ---
 {{ page.title }}
 ================

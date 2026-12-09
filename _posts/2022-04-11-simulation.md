@@ -13,9 +13,9 @@ title: "Simple Simulations for System Builders"
 related_posts:
   - "/2022/06/02/formal.html"
   - "/2021/10/20/simulation.html"
-  - "/2018/01/01/balls-into-bins.html"
+  - "/2024/04/17/formal.html"
 dissimilar_posts:
-  - "/2020/07/28/fish.html"
+  - "/2025/02/05/feketes.html"
 ---
 {{ page.title }}
 ================
